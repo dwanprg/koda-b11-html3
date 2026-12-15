@@ -11,6 +11,10 @@
 3. Buatkan hyperlyn menuju halaman hasil data survey.
 4. Isikan data survey pada tabel dengan isian yang memungkinkan jika form survey berhasil di submit (buatkan min. 10 data).
 
-### Result
+### Result Form
 
 ![Result](./images/result.jpeg)
+
+### Result Table Survey Smoker
+
+![Result](./images/survey-smoker.jpeg)
