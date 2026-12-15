@@ -1,0 +1,221 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: lavender;
+  color: black;
+  margin: 0;
+  padding: 25px 15px;
+}
+
+form {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.top {
+  background-color: white;
+  border: 1px solid white;
+  border-top: 10px solid purple;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 12px;
+}
+
+.top h2 {
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0 0 10px 0;
+}
+
+.top p {
+  font-size: 14px;
+  margin: 0;
+}
+
+form>div:nth-child(2)>div {
+  background-color: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+form>div:nth-child(2)>div>div:first-child {
+  margin-bottom: 15px;
+}
+
+form>div:nth-child(2)>div>div:first-child label {
+  font-size: 15px;
+  font-weight: 500;
+  float: none;
+  margin: 0;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid black;
+  padding: 8px 0;
+  font-size: 14px;
+  outline: none;
+  background-color: transparent;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-bottom: 2px solid purple;
+}
+
+input[type="radio"] {
+  float: left;
+  clear: left;
+  width: 20px;
+  height: 20px;
+  margin: 0 12px 14px 0;
+  accent-color: purple;
+  cursor: pointer;
+}
+
+input[type="radio"]+label {
+  float: left;
+  width: calc(100% - 32px);
+  font-size: 14px;
+  line-height: 20px;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0 10px 5px 0;
+  vertical-align: middle;
+  accent-color: purple;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background-color: purple;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 25px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+button[type="submit"]:hover {
+  background-color: blue;
+}
+
+button[type="reset"] {
+  float: right;
+  background-color: transparent;
+  color: purple;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+button[type="reset"]:hover {
+  background-color: rgba(103, 58, 183, 0.08);
+}
+
+form>div:last-child {
+  text-align: center;
+  margin-top: 20px;
+}
+
+form>div:last-child a {
+  color: purple;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+form>div:last-child a:hover {
+  text-decoration: underline;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  color: black;
+}
+
+body>div {
+  max-width: 820px;
+  margin: 0 auto;
+  background-color: white;
+  border: 1px solid whitesmoke;
+  border-top: 10px solid purple;
+  border-radius: 8px;
+  padding: 24px;
+  overflow-x: auto;
+}
+
+table caption h3 {
+  font-size: 24px;
+  font-weight: bold;
+  color: black;
+  text-align: left;
+  margin: 0 0 20px 0;
+}
+
+thead th {
+  background-color: lavender;
+  color: black;
+  font-weight: bold;
+  padding: 12px 8px;
+  border: 1px solid black;
+  text-align: center;
+}
+
+tbody td {
+  padding: 10px 8px;
+  border: 1px solid black;
+  text-align: center;
+}
+
+tbody td:nth-child(2) {
+  text-align: left;
+  padding-left: 14px;
+  text-transform: capitalize;
+}
+
+tbody tr:nth-child(even) {
+  background-color: lavender;
+}
+
+tbody tr:hover {
+  background-color: grey;
+}
+
+body>div>div {
+  margin-top: 24px;
+}
+
+body>div>div a {
+  background-color: purple;
+  color: white;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+body>div>div a:hover {
+  background-color: blue;
+}
