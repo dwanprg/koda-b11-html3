@@ -11,6 +11,10 @@
 3. Buatkan hyperlyn menuju halaman hasil data survey.
 4. Isikan data survey pada tabel dengan isian yang memungkinkan jika form survey berhasil di submit (buatkan min. 10 data).
 
+## MINITASK CSS
+1. Membuat styling untuk form survey menggunakan external css dengan inspirasi google forms.
+2. Tidak menggunakan property display (mengubah behavior rendering)
+
 ### Result Form
 
 ![Result](./images/result.jpeg)
