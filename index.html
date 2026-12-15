@@ -4,22 +4,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style/style.css">
   <title>FORM</title>
 </head>
 
 <body>
   <form>
+    <div class="top">
+      <h2>FORM SURVEY PEROKOK</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, officiis?</p>
+    </div>
     <div>
+
       <div>
-        <div>
-          <label for="name">Siapa nama anda?</label>
-        </div>
+        <div><label for="name">Siapa nama anda?</label></div>
         <input type="text" name="name" id="name" />
       </div>
+
       <div>
         <div><label for="age">Berapa umur anda?</label></div>
         <input type="number" name="age" id="age" />
       </div>
+
       <div>
         <div>
           <label for="gender-1">Apa jenis kelamin anda?</label>
@@ -29,6 +35,7 @@
         <input type="radio" name="gender" id="gender-2" value="p" />
         <label for="gender-2">Perempuan</label>
       </div>
+
       <div>
         <div>
           <label for="smoke-1">Apakah anda perokok?</label>
@@ -38,6 +45,7 @@
         <input type="radio" name="smoke" id="smoke-2" value="t" />
         <label for="smoke-2">Tidak</label>
       </div>
+
       <div>
         <div>
           <label> Jika anda perokok, rokok apa yang anda pernah coba? </label>
@@ -58,11 +66,9 @@
           <input type="checkbox" name="merk" id="merk-4" value="e" />
           <label for="merk-4">Esse</label>
         </div>
-        <div>
-          <button type="submit">Submit</button>
-          <button type="reset">Reset</button>
-        </div>
       </div>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
     </div>
     <div>
       <a href="result.html">Lihat Hasil Survey</a>
