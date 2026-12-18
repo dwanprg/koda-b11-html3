@@ -1,65 +1,68 @@
 <!doctype html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FORM</title>
-  </head>
-  <body>
-    <form>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FORM</title>
+</head>
+
+<body>
+  <form>
+    <div>
       <div>
-        <div>
-          <label for="name">Siapa nama anda?</label>
-        </div>
-        <input type="text" name="name" id="name" />
+        <label for="name">Siapa nama anda?</label>
+      </div>
+      <input type="text" name="name" id="name">
+    </div>
+    <div>
+      <div><label for="age">Berapa umur anda?</label></div>
+      <input type="number" name="age" id="age">
+    </div>
+    <div>
+      <div>
+        <label for="gender-1">Apa jenis kelamin anda?</label>
+      </div>
+      <input type="radio" name="gender" id="gender-1" value="l">
+      <label for="gender-1">Laki-laki</label>
+      <input type="radio" name="gender" id="gender-2" value="p">
+      <label for="gender-2">Perempuan</label>
+    </div>
+    <div>
+      <div>
+        <label for="smoke-1">Apakah anda perokok?</label>
+      </div>
+      <input type="radio" name="smoke" id="smoke-1" value="y">
+      <label for="smoke-1">Ya</label>
+      <input type="radio" name="smoke" id="smoke-2" value="t">
+      <label for="smoke-2">Tidak</label>
+    </div>
+    <div>
+      <div>
+        <label> Jika anda perokok, rokok apa yang anda pernah coba? </label>
       </div>
       <div>
-        <div><label for="age">Berapa umur anda?</label></div>
-        <input type="number" name="age" id="age" />
+        <input type="checkbox" name="merk" id="merk-1" value="ggf">
+        <label for="merk-1">Gudang Garam Filter</label>
       </div>
       <div>
-        <div>
-          <label for="gender-1">Apa jenis kelamin anda?</label>
-        </div>
-        <input type="radio" name="gender" id="gender-1" value="l" />
-        <label for="gender-1">Laki-laki</label>
-        <input type="radio" name="gender" id="gender-2" value="p" />
-        <label for="gender-2">Perempuan</label>
+        <input type="checkbox" name="merk" id="merk-2" value="ls">
+        <label for="merk-2">Lucky Strike</label>
       </div>
       <div>
-        <div>
-          <label for="smoke-1">Apakah anda perokok?</label>
-        </div>
-        <input type="radio" name="smoke" id="smoke-1" value="y" />
-        <label for="smoke-1">Ya</label>
-        <input type="radio" name="smoke" id="smoke-2" value="t" />
-        <label for="smoke-2">Tidak</label>
+        <input type="checkbox" name="merk" id="merk-3" value="m">
+        <label for="merk-3">Marlboro</label>
       </div>
       <div>
-        <div>
-          <label> Jika anda perokok, rokok apa yang anda pernah coba? </label>
-        </div>
-        <div>
-          <input type="checkbox" name="merk" id="merk-1" value="ggf" />
-          <label for="merk-1">Gudang Garam Filter</label>
-        </div>
-        <div>
-          <input type="checkbox" name="merk" id="merk-2" value="ls" />
-          <label for="merk-2">Lucky Strike</label>
-        </div>
-        <div>
-          <input type="checkbox" name="merk" id="merk-3" value="m" />
-          <label for="merk-3">Marlboro</label>
-        </div>
-        <div>
-          <input type="checkbox" name="merk" id="merk-4" value="e" />
-          <label for="merk-4">Esse</label>
-        </div>
-        <div>
-          <button type="submit">Submit</button>
-          <button type="reset">Reset</button>
-        </div>
+        <input type="checkbox" name="merk" id="merk-4" value="e">
+        <label for="merk-4">Esse</label>
       </div>
-    </form>
-  </body>
+      <div>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+    </div>
+  </form>
+</body>
+
 </html>
