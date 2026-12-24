@@ -8,7 +8,7 @@
 
 1. Membuat tabel di halaman baru pada project sebelumnya.
 2. Tabel dibuat untuk menghimpun data dari form survey dalam format yang baik dan benar.
-3. Buatkan hyperlyn menuju halaman hasil data survey.
+3. Buatkan hyperlink menuju halaman hasil data survey.
 4. Isikan data survey pada tabel dengan isian yang memungkinkan jika form survey berhasil di submit (buatkan min. 10 data).
 
 ## MINITASK CSS
