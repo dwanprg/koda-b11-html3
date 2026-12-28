@@ -12,8 +12,18 @@
 4. Isikan data survey pada tabel dengan isian yang memungkinkan jika form survey berhasil di submit (buatkan min. 10 data).
 
 ## MINITASK CSS
+
 1. Membuat styling untuk form survey menggunakan external css dengan inspirasi google forms.
 2. Tidak menggunakan property display (mengubah behavior rendering)
+
+## MINITASK JS DOM
+
+1. membuat halaman dengan form menyerupai google form.
+2. simpan data yang di submit ke dalam local storage.
+3. tampilkan setiap data yang disimpan ke halama baru (halaman submission).
+4. ketika broser di tutup, dan membuka kembali situs, tampilkan nama pada halaman submission data diambil dari form yang disubmit sebelumnya.
+
+
 
 ## Tag HTML yang Dipakai
 
