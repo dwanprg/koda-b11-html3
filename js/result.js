@@ -1,19 +1,18 @@
-const table = document.getElementById("data")
+const table = $("#data")
 const formData = JSON.parse(window.localStorage.getItem("data")) || []
 
 function td(text) {
-  const td = document.createElement("td")
-  td.textContent = text
+  const td = $("<td>")
+  td.text(text)
   return td
 }
 
 formData.forEach((data, index) => {
 
-  const tr = document.createElement("tr")
+  const tr = $("<tr>").addClass("even:bg-purple-100 hover:bg-gray-300")
 
-  tr.append(td(index + 1 + "."))
-  tr.append(td(data.name))
-  tr.append(td(data.age))
+  tr.append(td(index + 1 + "."), td(data.name), td(data.age))
+
   if (data.gender === "l") {
     tr.append(td("L"))
   } else {
@@ -38,5 +37,7 @@ formData.forEach((data, index) => {
       }
     }
   })
+  tr.find("td").addClass("py-2 px-2 border border-black text-center")
+  tr.find("td:eq(1)").removeClass("text-center").addClass("text-left pl-3.5 capitalize")
   table.append(tr)
 });
