@@ -4,73 +4,96 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
   <title>FORM</title>
 </head>
 
-<body>
-  <form id="form">
-    <div class="top">
-      <h1>FORM SURVEY PEROKOK</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, officiis?</p>
+<body class="box-border bg-violet-100 text-black m-0 px-4 py-6 font-serif">
+  <form id="form" class="max-w-screen-sm mx-auto">
+    <div class="bg-white border border-white border-t-8 border-t-purple-700 rounded-3xl p-6 mb-3">
+      <h1 class="text-3xl font-normal mb-2.5">FORM SURVEY PEROKOK</h1>
+      <p class="text-sm m-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, officiis?</p>
     </div>
     <div>
-      <div>
-        <div><label for="name">Siapa nama anda?</label></div>
-        <input type="text" name="name" id="name">
+      <div class="bg-white p-6 rounded-2xl mb-3 overflow-hidden">
+        <div class="mb-4"><label for="name" class="text-base font-medium float-none m-0">Siapa nama anda?</label></div>
+        <input type="text" name="name" id="name"
+          class="w-full border-0 border-b border-black py-2 bg-transparent text-sm outline-none focus:border-b-2 focus:border-purple-700">
       </div>
 
-      <div>
-        <div><label for="age">Berapa umur anda?</label></div>
-        <input type="number" name="age" id="age">
+      <div class="bg-white p-6 rounded-2xl mb-3 overflow-hidden">
+        <div class="mb-4"><label for="age" class="text-base font-medium float-none m-0">Berapa umur anda?</label></div>
+        <input type="number" name="age" id="age"
+          class="w-full border-0 border-b border-black py-2 bg-transparent text-sm outline-none focus:border-b-2 focus:border-purple-700">
       </div>
 
-      <div>
-        <div>
-          <label>Apa jenis kelamin anda?</label>
+      <div class="bg-white p-6 rounded-2xl mb-3 overflow-hidden">
+        <div class="mb-4">
+          <label class="text-base font-medium float-none m-0">Apa jenis kelamin anda?</label>
         </div>
-        <input type="radio" name="gender" id="gender-1" value="l">
-        <label for="gender-1">Laki-laki</label>
-        <input type="radio" name="gender" id="gender-2" value="p">
-        <label for="gender-2">Perempuan</label>
+        <div class="flex items-center mb-3.5">
+          <input type="radio" name="gender" id="gender-1" value="l"
+            class="w-3.5 h-3.5 mr-3 accent-purple-700 cursor-pointer">
+          <label for="gender-1" class="cursor-pointer">Laki-laki</label>
+        </div>
+        <div class="flex items-center mb-3.5">
+          <input type="radio" name="gender" id="gender-2" value="p"
+            class="w-3.5 h-3.5 mr-3 accent-purple-700 cursor-pointer">
+          <label for="gender-2" class="cursor-pointer">Perempuan</label>
+        </div>
       </div>
 
-      <div>
-        <div>
-          <label>Apakah anda perokok?</label>
+      <div class="bg-white p-6 rounded-2xl mb-3 overflow-hidden">
+        <div class="mb-4">
+          <label class="text-base font-medium float-none m-0">Apakah anda perokok?</label>
         </div>
-        <input type="radio" name="smoke" id="smoke-1" value="y">
-        <label for="smoke-1">Ya</label>
-        <input type="radio" name="smoke" id="smoke-2" value="t">
-        <label for="smoke-2">Tidak</label>
+        <div class="flex items-center mb-3.5">
+          <input type="radio" name="smoke" id="smoke-1" value="y"
+            class="w-3.5 h-3.5 mr-3 accent-purple-700 cursor-pointer">
+          <label for="smoke-1" class="cursor-pointer">Ya</label>
+        </div>
+        <div class="flex items-center mb-3.5">
+          <input type="radio" name="smoke" id="smoke-2" value="t"
+            class="w-3.5 h-3.5 mr-3 accent-purple-700 cursor-pointer">
+          <label for="smoke-2" class="cursor-pointer">Tidak</label>
+        </div>
       </div>
 
-      <div>
-        <div>
-          <label>Jika anda perokok, rokok apa yang anda pernah coba?</label>
+      <div class="bg-white p-6 rounded-2xl mb-3 overflow-hidden">
+        <div class="mb-4">
+          <label class="text-base font-medium float-none m-0">Jika anda perokok, rokok apa yang anda pernah
+            coba?</label>
         </div>
-        <div>
-          <input type="checkbox" name="merk" id="merk-1" value="ggf">
-          <label for="merk-1">Gudang Garam Filter</label>
+        <div class="mb-1.5 flex items-center">
+          <input type="checkbox" name="merk" id="merk-1" value="ggf"
+            class="w-3.5 h-3.5 mr-2.5 accent-purple-700 align-middle cursor-pointer">
+          <label for="merk-1" class="cursor-pointer">Gudang Garam Filter</label>
         </div>
-        <div>
-          <input type="checkbox" name="merk" id="merk-2" value="ls">
-          <label for="merk-2">Lucky Strike</label>
+        <div class="mb-1.5 flex items-center">
+          <input type="checkbox" name="merk" id="merk-2" value="ls"
+            class="w-3.5 h-3.5 mr-2.5 accent-purple-700 align-middle cursor-pointer">
+          <label for="merk-2" class="cursor-pointer">Lucky Strike</label>
         </div>
-        <div>
-          <input type="checkbox" name="merk" id="merk-3" value="m">
-          <label for="merk-3">Marlboro</label>
+        <div class="mb-1.5 flex items-center">
+          <input type="checkbox" name="merk" id="merk-3" value="m"
+            class="w-3.5 h-3.5 mr-2.5 accent-purple-700 align-middle cursor-pointer">
+          <label for="merk-3" class="cursor-pointer">Marlboro</label>
         </div>
-        <div>
-          <input type="checkbox" name="merk" id="merk-4" value="e">
-          <label for="merk-4">Esse</label>
+        <div class="mb-1.5 flex items-center">
+          <input type="checkbox" name="merk" id="merk-4" value="e"
+            class="w-3.5 h-3.5 mr-2.5 accent-purple-700 align-middle cursor-pointer">
+          <label for="merk-4" class="cursor-pointer">Esse</label>
         </div>
       </div>
-      <button type="submit">Submit</button>
-      <button type="reset">Reset</button>
+      <button type="submit"
+        class="bg-purple-700 text-white border-0 rounded-xl py-2.5 px-6 text-sm font-medium mt-1 hover:bg-blue-600">Submit</button>
+      <button type="reset"
+        class="float-right bg-transparent text-purple-700 border-0 rounded-xl py-2.5 px-6 text-sm font-medium mt-1 hover:bg-purple-300">Reset</button>
     </div>
-    <div>
-      <a href="result.html">Lihat Hasil Survey</a>
+    <div class="text-center mt-5">
+      <a href="result.html" class="text-purple-700 no-underline text-sm font-medium hover:underline">Lihat Hasil
+        Survey</a>
     </div>
   </form>
   <script src="js/script.js"></script>

@@ -4,37 +4,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
   <title>Survey Results on Smokers</title>
 </head>
 
-<body>
-  <div>
-    <table>
+<body class="box-border bg-violet-100 text-black m-0 px-4 py-4 font-serif">
+  <div
+    class="max-w-4xl mx-auto bg-white border border-gray-100 border-t-8 border-t-purple-700 rounded-3xl p-6 overflow-x-auto">
+    <table class="w-full border-collapse text-sm text-black">
       <caption>
-        <h1>Survey Results on Smokers</h1>
+        <h1 class="text-2xl font-bold text-black text-left mb-5">Survey Results on Smokers</h1>
       </caption>
       <thead>
         <tr>
-          <th rowspan="2">#</th>
-          <th rowspan="2">Name</th>
-          <th rowspan="2">Age</th>
-          <th rowspan="2">Gender</th>
-          <th rowspan="2">Smoker</th>
-          <th colspan="4">Merk</th>
+          <th rowspan="2" class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">#</th>
+          <th rowspan="2" class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">Name</th>
+          <th rowspan="2" class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">Age</th>
+          <th rowspan="2" class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">Gender
+          </th>
+          <th rowspan="2" class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">Smoker
+          </th>
+          <th colspan="4" class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">Merk</th>
         </tr>
         <tr>
-          <th>GG. Filter</th>
-          <th>L. Strike</th>
-          <th>Marlboro</th>
-          <th>Esse</th>
+          <th class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">GG. Filter</th>
+          <th class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">L. Strike</th>
+          <th class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">Marlboro</th>
+          <th class="bg-purple-100 text-black font-bold py-3 px-2 border border-black text-center">Esse</th>
         </tr>
       </thead>
       <tbody id="data">
       </tbody>
     </table>
-    <div>
-      <a href="index.html">Kembali</a>
+    <div class="mt-8 pb-2.5">
+      <a href="index.html"
+        class="bg-purple-700 text-white no-underline py-2.5 px-4 rounded-xl text-sm font-medium hover:bg-blue-600">Kembali</a>
     </div>
   </div>
   <script src="js/result.js"></script>
